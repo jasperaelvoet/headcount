@@ -1,0 +1,51 @@
+name: HeadCount
+options:
+  bundleIdPrefix: com.jasperaelvoet
+  deploymentTarget: { iOS: "26.0" }
+packages:
+  HeadCountCore: { path: HeadCountCore }
+targets:
+  HeadCount:
+    type: application
+    platform: iOS
+    sources: [App]
+    dependencies: [{ package: HeadCountCore }]
+    # `xcodebuild test` runs the walkthrough that records the screen: tools/record/record.sh.
+    scheme:
+      testTargets: [Recorder]
+      testPlans: [{ path: tools/record/Recorder.xctestplan, defaultPlan: true }]
+    settings:
+      base:
+        SWIFT_VERSION: "6.0"
+        PRODUCT_BUNDLE_IDENTIFIER: com.jasperaelvoet.headcount
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "9"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: 6TX949S8S5
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Count Off
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        ITSAppUsesNonExemptEncryption: false
+        # Without this an iPhone holds every app animation at 60 frames a second, whatever the screen can do.
+        CADisableMinimumFrameDurationOnPhone: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSCameraUsageDescription: Counts the people in your group. Faces are processed on this iPhone only and are erased when you finish.
+  # Not part of the app. Taps through it on a phone or simulator while Xcode records the screen.
+  Recorder:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [tools/record/Recorder]
+    dependencies: [{ target: HeadCount }]
+    settings:
+      base:
+        SWIFT_VERSION: "6.0"
+        PRODUCT_BUNDLE_IDENTIFIER: com.jasperaelvoet.headcount.recorder
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: 6TX949S8S5

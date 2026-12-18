@@ -1,0 +1,9 @@
+[
+ {"name":"hero","theme":"ink","title":"Everyone here?<br>Know in seconds.","sub":"Sweep your iPhone across the group.<br>Count Off counts every face once.","screen":"scan_2.png","here":10},
+ {"name":"start","theme":"paper","title":"Say how many<br>you expect.","sub":"Type it, or spin the dial.","sublines":1,"screen":"start21.png","here":3},
+ {"name":"sweep","theme":"paper","title":"Every face,<br>counted once.","sub":"A green tick means counted, even when the camera passes someone twice.","screen":"scan_3.png","here":12},
+ {"name":"check","theme":"paper","title":"Not sure?<br>You decide.","sub":"Look-alikes are never counted silently.","sublines":1,"screen":"check_1.png","here":18},
+ {"name":"missing","theme":"paper","title":"Know how many<br>are missing.","sub":"Scan again, or add them by hand.","sublines":1,"screen":"result_missing.png","here":20},
+ {"name":"everyone","theme":"green","title":"Everyone<br>is here.","sub":"Finish, and every face is erased.","sublines":1,"screen":"result_all.png","here":23},
+ {"name":"private","theme":"ink","title":"Faces never leave<br>your iPhone.","list":["No account. No internet. No cloud.","Erased the moment you tap Finish.","No photos saved. Nothing shared.","Hidden when you switch apps."],"foot":"Counting happens on your iPhone, in memory, and nowhere else.","here":23}
+]

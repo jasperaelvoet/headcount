@@ -1,0 +1,20 @@
+# Runs the tests of the counting package on a Mac.
+name: Tests
+on:
+  push:
+    branches: [main]
+    paths: ["HeadCountCore/**", ".github/workflows/test.yml"]
+  pull_request:
+    paths: ["HeadCountCore/**", ".github/workflows/test.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: HeadCountCore
+      - run: swift test
+        working-directory: HeadCountCore

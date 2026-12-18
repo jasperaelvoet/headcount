@@ -1,0 +1,9 @@
+{
+  "configurations" : [ { "id" : "5C1E0A52-6B0B-4D1C-9C55-0E2B7A6D4F10", "name" : "Recording", "options" : { } } ],
+  "defaultOptions" : {
+    "preferredScreenCaptureFormat" : "screenRecording",
+    "uiTestingScreenshotsLifetime" : "keepAlways"
+  },
+  "testTargets" : [ { "target" : { "containerPath" : "container:HeadCount.xcodeproj", "identifier" : "1FC196E4F0FD344033046D71", "name" : "Recorder" } } ],
+  "version" : 1
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Count Off: Group Head Counter",
+  "short_name": "Count Off",
+  "description": "Count your group in seconds, on your iPhone.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#F4F3EF",
+  "theme_color": "#0B0B0C",
+  "icons": [
+    { "src": "assets/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "related_applications": [
+    { "platform": "itunes", "url": "https://apps.apple.com/app/id6846535187", "id": "6846535187" }
+  ]
+}
