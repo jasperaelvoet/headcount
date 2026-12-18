@@ -1,0 +1,1 @@
+headcount,attendance,roll,call,teacher,school,class,field,trip,bus,tour,guide,camp,tally,crowd,face

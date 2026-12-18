@@ -1,0 +1,1 @@
+Count Off is now open source: anyone can read the code and check that faces never leave your iPhone. The app itself works exactly as before.
